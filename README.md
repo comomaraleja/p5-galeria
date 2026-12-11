@@ -1,9 +1,9 @@
 # Ensayos p5.js
 
-Galería de mis sketches hechos en el [editor de p5.js](https://editor.p5js.org/aleja.correa/sketches).
+Galería de pequeños sketches hechos en el [editor de p5.js](https://editor.p5js.org/aleja.correa/sketches).
+
 Cada sketch se puede ver en vivo, jugar con él y leer su código.
 
-Hecho con Next.js, React y Tailwind. Se publica en GitHub Pages.
 
 ## Desarrollo
 
@@ -24,4 +24,3 @@ npm run update     # baja los sketches y genera las miniaturas
 - `npm run thumbs` genera las miniaturas en `public/thumbs/` (usa Google Chrome).
 - Títulos, descripciones y etiquetas se editan en `data/notes.json`.
 
-Después de actualizar, hago commit y push: el sitio se publica solo.
