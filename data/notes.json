@@ -1,0 +1,90 @@
+{
+  "HQU_17FKc": {
+    "description": "Primeros trazos: un círculo con su centro y líneas que convergen en un punto."
+  },
+  "gxx_yOeUA": {
+    "description": "Tres círculos concéntricos."
+  },
+  "-ylUxW1RP": {
+    "description": "Rectángulos superpuestos que juegan con el orden de dibujo."
+  },
+  "E7MD7V-Ej": {
+    "title": "Polygons",
+    "description": "Un polígono irregular construido vértice a vértice con beginShape()."
+  },
+  "b9L8Wr5uz": {
+    "description": "Pares de arcos en espejo que forman pétalos de distintas alturas."
+  },
+  "Z35_IWxQl": {
+    "description": "Arcos concéntricos que van girando su apertura."
+  },
+  "atiryaL3C": {
+    "title": "Triangle",
+    "description": "Un triángulo, la forma más simple."
+  },
+  "HeDkLKqDd": {
+    "title": "Colors",
+    "description": "Composición de bloques de color con una paleta de seis tonos."
+  },
+  "NBBngSLuT": {
+    "title": "Bruno Munari · cara",
+    "description": "Una cara sobre una grilla roja, inspirada en Bruno Munari. Presioná una tecla para guardarla."
+  },
+  "Lhwoemml3": {
+    "description": "Mové el mouse de izquierda a derecha: cuadrado, círculo o triángulo según dónde estés."
+  },
+  "jjK9_TmH2": {
+    "title": "Drawing",
+    "description": "Hacé clic y arrastrá para dibujar con cuadrados temblorosos; cuanto más abajo, más tiemblan. Una tecla guarda y limpia."
+  },
+  "q8RSEgAFU": {
+    "title": "Frames",
+    "description": "Un marco que se va llenando en tres etapas: rectángulos rojos, círculos blancos y de nuevo rojo."
+  },
+  "nQJduS3I1": {
+    "title": "Bruno Munari · forma",
+    "description": "Un rostro dibujado con una sola línea continua y ojos reutilizados con translate().",
+    "tags": [
+      "guarda imagen"
+    ]
+  },
+  "xSi5J3MHe": {
+    "title": "Sinus visualisation",
+    "description": "Visualización de la función seno con sliders de frecuencia y cantidad de puntos. Teclas 1 y 2 cambian el modo."
+  },
+  "p1UPj3L3T": {
+    "title": "Loops / patterns",
+    "description": "Una grilla de rectángulos construida con dos for anidados.",
+    "tags": []
+  },
+  "RRTRBQkXv": {
+    "title": "Animation sin/cos",
+    "description": "Ondas que nacen del centro: el tamaño de cada círculo sigue un seno según su distancia.",
+    "tags": [
+      "animado"
+    ]
+  },
+  "3Y0KyYp0e": {
+    "title": "Grid patterns",
+    "description": "Una grilla de líneas al azar: diagonales, verticales u horizontales. Cada tecla genera una nueva."
+  },
+  "mX_s48xcb": {
+    "title": "Translate",
+    "description": "Un cuadrado que gira con la posición horizontal del mouse."
+  },
+  "lDF0Ll43J": {
+    "description": "Cuadrados que se achican y rotan formando una espiral. Probá los sliders."
+  },
+  "7-8yCQPYJ": {
+    "title": "Grid truchet",
+    "description": "Mosaico de Truchet: cada celda es un triángulo en una de cuatro orientaciones."
+  },
+  "sS4V3I6in": {
+    "title": "Pruebita",
+    "description": "Una variación del truchet que mezcla triángulos con círculos grandes y chicos."
+  },
+  "fJe7UvUXi": {
+    "title": "Band christmas",
+    "description": "Círculos que rotan y se repiten como una guirnalda. Jugá con los sliders."
+  }
+}

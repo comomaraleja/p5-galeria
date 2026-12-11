@@ -1,0 +1,302 @@
+[
+  {
+    "id": "HQU_17FKc",
+    "slug": "fundamentals",
+    "name": "Fundamentals",
+    "title": "Fundamentals",
+    "description": "Primeros trazos: un círculo con su centro y líneas que convergen en un punto.",
+    "createdAt": "2025-09-29T15:44:42.067Z",
+    "updatedAt": "2025-09-29T16:01:12.658Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/HQU_17FKc",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(250);\n  strokeWeight(3)\n  circle(250,250,65)\n  point(250,250)\n  line(100,100,100,400)\n  line(200,150, 200,350)\n  line(300, 200, 300,300)\n  line(100,100,400,250)\n  line(100,400,400,250)\n  //circle(250,250,65)\n}"
+  },
+  {
+    "id": "gxx_yOeUA",
+    "slug": "circle",
+    "name": "Circle",
+    "title": "Circle",
+    "description": "Tres círculos concéntricos.",
+    "createdAt": "2025-09-29T16:08:37.771Z",
+    "updatedAt": "2025-09-29T16:08:37.771Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/gxx_yOeUA",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(220);\n  circle(250,250,400)\n  circle(250,250,300)\n  circle(250,250,200)\n}"
+  },
+  {
+    "id": "-ylUxW1RP",
+    "slug": "rect",
+    "name": "Rect",
+    "title": "Rect",
+    "description": "Rectángulos superpuestos que juegan con el orden de dibujo.",
+    "createdAt": "2025-09-30T14:28:09.523Z",
+    "updatedAt": "2025-09-30T14:28:23.551Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/-ylUxW1RP",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(220);\n  rect(150,150,200,200)\n  rect(200,200,200,200)\n  rect(150,50,200,100)\n}"
+  },
+  {
+    "id": "E7MD7V-Ej",
+    "slug": "polygons",
+    "name": "Poligons",
+    "title": "Polygons",
+    "description": "Un polígono irregular construido vértice a vértice con beginShape().",
+    "createdAt": "2025-09-30T14:53:26.947Z",
+    "updatedAt": "2025-09-30T14:53:26.947Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/E7MD7V-Ej",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(220);\n  //triangle(250, 150, 400, 400, 100, 400)\n  beginShape()\n  vertex(100, 50)\n  vertex(400, 100)\n  vertex(450, 300)\n  vertex(200, 450)\n  vertex(50, 350)\n  vertex(150, 200)\n  endShape(CLOSE)\n}"
+  },
+  {
+    "id": "b9L8Wr5uz",
+    "slug": "arcs1",
+    "name": "arcs1",
+    "title": "arcs1",
+    "description": "Pares de arcos en espejo que forman pétalos de distintas alturas.",
+    "createdAt": "2025-09-30T16:08:34.496Z",
+    "updatedAt": "2025-09-30T16:09:23.884Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/b9L8Wr5uz",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n  angleMode(DEGREES)\n}\n\nfunction draw() {\n  background(220);\n  arc(150, 250, 150, 200, 90, 180)\n  arc(150, 250, 100, 200, 0, 90)\n  arc(250, 250, 100, 400, -180, -90)\n  arc(250, 250, 100, 400, -90, 0)\n  arc(350, 250, 100, 500, 90, 180)\n  arc(350, 250, 100, 500, 0, 90)\n\n}"
+  },
+  {
+    "id": "Z35_IWxQl",
+    "slug": "arcs2",
+    "name": "arcs2",
+    "title": "arcs2",
+    "description": "Arcos concéntricos que van girando su apertura.",
+    "createdAt": "2025-09-30T16:14:41.454Z",
+    "updatedAt": "2025-09-30T16:14:46.034Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/Z35_IWxQl",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n  angleMode(DEGREES)\n}\n\nfunction draw() {\n  background(220);\n  arc(250, 250, 400, 400, -45, 45)\n  arc(250, 250, 300, 300, -25, 65)\n  arc(250, 250, 200, 200, -10, 90)\n  arc(250, 250, 100, 100, 10, 120)\n}"
+  },
+  {
+    "id": "atiryaL3C",
+    "slug": "triangle",
+    "name": "triangle",
+    "title": "Triangle",
+    "description": "Un triángulo, la forma más simple.",
+    "createdAt": "2025-09-30T16:26:35.270Z",
+    "updatedAt": "2025-09-30T16:26:35.270Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/atiryaL3C",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(220);\n  strokeWeight(2)\n  //noFill()\n  //noStroke()\n  triangle(250,150,400,400,100,400)\n}"
+  },
+  {
+    "id": "HeDkLKqDd",
+    "slug": "colors",
+    "name": "colors",
+    "title": "Colors",
+    "description": "Composición de bloques de color con una paleta de seis tonos.",
+    "createdAt": "2025-09-30T18:03:31.540Z",
+    "updatedAt": "2025-09-30T18:03:31.540Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/HeDkLKqDd",
+    "tags": [],
+    "code": "function setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(220);\n  noStroke()\n  fill(\"#0d3b66\")\n  rect(0,0,200,500)\n  fill(\"#f95738\")\n  rect(200,0,500,250)\n  fill(\"#f4d35e\")\n  rect(200,250,150,125)\n  fill(\"#ee964b\")\n  rect(350,250,150,125)\n  fill(\"#faf0ca\")\n  rect(200,375,150,125)\n  fill(\"#548687\")\n  rect(350,375,150,125)\n}"
+  },
+  {
+    "id": "NBBngSLuT",
+    "slug": "bruno-munari-cara",
+    "name": "sketch1-BrunoMunariFace",
+    "title": "Bruno Munari · cara",
+    "description": "Una cara sobre una grilla roja, inspirada en Bruno Munari. Presioná una tecla para guardarla.",
+    "createdAt": "2025-09-30T18:04:03.189Z",
+    "updatedAt": "2025-10-01T15:44:43.556Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/NBBngSLuT",
+    "tags": [
+      "guarda imagen"
+    ],
+    "code": "let yMouth = 400\nlet yEye=150\nlet dEyes=30\n\nfunction setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(0);\n  strokeWeight(8)\n  stroke(\"#ff312e\")\n  \n  line(50,50,50,450)\n  line(150,50,150,450)\n  line(250,50,250,450)\n  line(350,50,350,450)\n  line(450,50,450,450)\n  \n  line(50,50,450,50)\n  line(50,150,450,150)\n  line(50,250,450,250)\n  line(50,350,450,350)\n  line(50,450,450,450)\n  \n  line(50,150,150,50)\n  line(150,50,250,150)\n  line(250,150,350,50)\n  line(350,50,450,150)\n  \n  line(150,250,250,350)\n  line(350,250,250,350)\n  \n  line (150, yMouth, 350, yMouth)\n  \n  fill(\"#ff312e\")\n  circle(yEye,yEye,dEyes)\n  circle(350,yEye,dEyes)\n}\n\nfunction keyPressed(){\n  console.log(\"key pressed\");\n  save(\"face_bruno_munari.png\")\n}"
+  },
+  {
+    "id": "Lhwoemml3",
+    "slug": "conditionals",
+    "name": "Conditionals",
+    "title": "Conditionals",
+    "description": "Mové el mouse de izquierda a derecha: cuadrado, círculo o triángulo según dónde estés.",
+    "createdAt": "2025-10-09T14:59:18.660Z",
+    "updatedAt": "2025-10-15T14:10:39.190Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/Lhwoemml3",
+    "tags": [
+      "mouse"
+    ],
+    "code": "function setup() {\n  createCanvas(500, 500);\n}\n\nfunction draw() {\n  background(255);\n  fill(0)\n  noStroke()\n  if (mouseX < width/3) {\n    rectMode(CENTER)\n    //rect(width/2, height/2, 400, 400)\n    square(width/2, height/2, 400)\n  }\n  else if (mouseX < 2*width/3){\n    circle(width/2, height/2, 400)\n  }\n  else {\n    triangle(250, 50, 450, 450, 50, 450)\n  }\n}"
+  },
+  {
+    "id": "jjK9_TmH2",
+    "slug": "drawing",
+    "name": "drawing",
+    "title": "Drawing",
+    "description": "Hacé clic y arrastrá para dibujar con cuadrados temblorosos; cuanto más abajo, más tiemblan. Una tecla guarda y limpia.",
+    "createdAt": "2025-10-15T14:46:24.579Z",
+    "updatedAt": "2025-10-16T15:01:00.385Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/jjK9_TmH2",
+    "tags": [
+      "mouse",
+      "aleatorio",
+      "guarda imagen"
+    ],
+    "code": "function setup() {\n  createCanvas(500, 500);\n  //pasar la funcion background a la funcion setup crea un efecto de     capas y evita que cuando dibujemos, cada dibujo sea borrado cuando se ejecute la funcion background\n   background(0);\n}\n\nfunction draw() {\n  fill(0)\n  //noFill()\n  stroke(255)\n  //stroke(random(0,255),random(0,255),random(0,255))\n  strokeWeight(2)\n  //noStroke()\n  if (mouseIsPressed){\n  //circle(mouseX, mouseY, random(10,50))\n    myPattern(mouseX, mouseY, 25, mouseY/10)\n    //rect(mouseX, mouseY, 50, 50)\n  }\n    \n}\n\nfunction keyPressed () {\n  save(\"draw.png\")\n  background(0)\n}\n\nfunction myPattern(x,y,d,amp){\n  beginShape()\n    vertex(x-d/2 + random(-amp, amp), y-d/2 + random(-amp, amp))\n    vertex(x+d/2 + random(-amp, amp), y-d/2 + random(-amp, amp))\n    vertex(x+d/2 + random(-amp, amp), y+d/2 + random(-amp, amp))\n    vertex(x-d/2 + random(-amp, amp), y+d/2 + random(-amp, amp))\n  endShape(CLOSE)\n}"
+  },
+  {
+    "id": "q8RSEgAFU",
+    "slug": "frames",
+    "name": "frames",
+    "title": "Frames",
+    "description": "Un marco que se va llenando en tres etapas: rectángulos rojos, círculos blancos y de nuevo rojo.",
+    "createdAt": "2025-10-16T15:17:40.787Z",
+    "updatedAt": "2025-10-17T16:29:15.018Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/q8RSEgAFU",
+    "tags": [
+      "animado",
+      "aleatorio",
+      "guarda imagen"
+    ],
+    "code": "function setup() {\n  createCanvas(500, 500);\n  background(0);\n  noFill()\n  stroke(255)\n  strokeWeight(4)\n  rect(50,50,400,400)\n}\n\nfunction draw() {\n  if(frameCount<200){\nstroke(\"red\"); rect(random(75,400),random(75,400),random(10,40),random(10,40))\n  }\n  else if (frameCount<400){\n    stroke('white')\n      circle(random(100,400), random(100,400),random(5, 50))\n\n  }\n  else if(frameCount<600){\n  stroke(\"red\");                          rect(random(75,400),random(75,400),random(10,40),random(10,40))\n  }\n  else{\n    noLoop()\n  }\n}\nfunction keyPressed(){\n  save('frame.png')\n}"
+  },
+  {
+    "id": "nQJduS3I1",
+    "slug": "bruno-munari-forma",
+    "name": "brunomunarishape",
+    "title": "Bruno Munari · forma",
+    "description": "Un rostro dibujado con una sola línea continua y ojos reutilizados con translate().",
+    "createdAt": "2025-10-17T16:53:51.735Z",
+    "updatedAt": "2025-10-20T22:11:11.414Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/nQJduS3I1",
+    "tags": [
+      "guarda imagen"
+    ],
+    "code": "\nfunction setup() {\n  createCanvas(500, 500);\n  background(255);\n}\n\nfunction draw() {\n  noFill()\n  stroke(0)\n  strokeWeight(5)\n  \n  \n  beginShape()\n  //left face\n  vertex(200, 50)\n  vertex(250, 100)\n  vertex(250, 300)\n  vertex(180, 200)\n  vertex(200,50)\n  \n  //right face\n  vertex(250,100)\n  vertex(300, 50)\n  vertex(320,200)\n  \n  //mouth\n  vertex(250,300)\n  vertex(370, 350)//\n  vertex(250, 330)\n  vertex(130, 350)\n  vertex(250, 370)\n  vertex(370, 350)//\n  vertex(250, 400)\n  vertex(130,350)\n  vertex(250,300)\n  vertex(250, 330)\n  endShape();\n  \n  line(250, 400, 250, 370)\n  \n  dibujaOjo()\n  translate(260,0)\n  noFill()\n  dibujaOjo()\n}\n\nfunction dibujaOjo(){\n  //eye\n  beginShape()\n  vertex(190, 110)//\n  vertex(120, 50)\n  vertex(50,110)//\n  vertex(120, 170)\n  vertex(190, 110)\n  vertex(120, 75)\n  vertex(50,110)//\n  vertex(120, 140)\n  vertex(190, 110)//\n  endShape()\n  circle(120,108, 55)\n  fill(255)\n  circle(120,108,10)\n  \n}\n\n function mouseClicked(){\n  console.log(mouseX, mouseY)\n }\n\nfunction keyPressed(){\n  save(\"sketch.jpg\")\n}"
+  },
+  {
+    "id": "p1UPj3L3T",
+    "slug": "loops-patterns",
+    "name": "loops/patterns",
+    "title": "Loops / patterns",
+    "description": "Una grilla de rectángulos construida con dos for anidados.",
+    "createdAt": "2025-10-20T22:16:54.956Z",
+    "updatedAt": "2025-10-21T19:33:33.829Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/p1UPj3L3T",
+    "tags": [],
+    "code": "let nb=10;\n//inicializamos la variable en cero puesto que estamos antes del la\n//funcion inicializadora setup, por lo cual requiere un valor por default\n//hasta que la inicializacion este completa\nlet dim=0;\nlet margin = 20;\n\nfunction setup() {\n  createCanvas(500, 500);\n  dim=(width-2*margin)/nb\n}\n\nfunction draw() {\n  background(0);\n  stroke(255)\n  strokeWeight(3)\n  fill(255)\n  // Nos permite dibujar rectangulos desde el centro\n  rectMode(CENTER)\nfor (let j = 0; j<nb; j=j+1){\n  \n  for (let i=0; i<nb; i=i+1){\n    rect(margin+dim/2+i*dim,\n         margin+dim/2+j*dim, \n         0.6*dim,0.4*dim)\n    //circle(dim/2+i*dim,dim/2+j*dim,dim*random(0.1,0.9))\n    //circle(dim/2+i*dim,dim/2+j*dim,dim*random(0.1,0.9))\n    //rect(dim/2+i*dim,dim/2+j*dim, random(0.1,0.9)*dim,     random(0.1,0.9)*dim)\n    //myPattern(dim/2+i*dim,dim/2+j*dim, 10,10)\n\n    }\n  }\n}\n\nfunction myPattern(x,y,d,amp){\n  beginShape()\n    vertex(x-d/2 + random(-amp, amp), y-d/2 + random(-amp, amp))\n    vertex(x+d/2 + random(-amp, amp), y-d/2 + random(-amp, amp))\n    vertex(x+d/2 + random(-amp, amp), y+d/2 + random(-amp, amp))\n    vertex(x-d/2 + random(-amp, amp), y+d/2 + random(-amp, amp))\n  endShape(CLOSE)\n}\n\n//function keyPressed(){\n  //save('pattern.png')\n//}"
+  },
+  {
+    "id": "xSi5J3MHe",
+    "slug": "sinus-visualisation",
+    "name": "U3_L1_sinus_visualisation copy",
+    "title": "Sinus visualisation",
+    "description": "Visualización de la función seno con sliders de frecuencia y cantidad de puntos. Teclas 1 y 2 cambian el modo.",
+    "createdAt": "2025-10-21T19:31:38.504Z",
+    "updatedAt": "2025-10-21T19:31:38.504Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/xSi5J3MHe",
+    "tags": [
+      "controles",
+      "animado",
+      "guarda imagen"
+    ],
+    "code": "//---------------------------------------\nvar angle = 0;\nvar diametre = 0;\nvar frequence = 1;\nvar mode = 0; // 0 = cercle, 1 = croix (rotation), 2 = croix (taille + rotation)\n\nvar nbPoints = 6;\nvar dephasage = 20;\n\n//---------------------------------------\nvar chkSinValues;\nvar sliderFrequence, sliderNbPoints;\n\n//------------------------------------\nfunction setup() \n{\n  createCanvas(500, 500).parent(\"container-canvas\");\n  chkSinValues = createCheckbox(\"values\", true).parent(\"controls\");\n  sliderFrequence = createSlider(1,4,1).parent(\"controls\");\n  sliderNbPoints = createSlider(1,8,1).parent(\"controls\");\n}\n\n//---------------------------------------\nfunction draw() {\n  frequence = int(sliderFrequence.value()); \n  nbPoints = int(sliderNbPoints.value());\n  // Dessin du fond en blanc\n  background(255);\n  // Pas de contour\n  noStroke();\n  // Dessin de l'ellipse\n  if (mode == 0) \n  {\n    let amp = nbPoints == 1 ? height/2 : width/nbPoints;\n    for (var i=0;i<nbPoints;i++)\n    {\n      diametre = amp * getSinValue(dephasage*i);\n      fill(getGreyValue(i));\n      ellipse(i*width/nbPoints + width/nbPoints/2, 375, diametre, diametre);\n    }\n  } else if (mode == 1) \n  {\n    for (var i=0;i<nbPoints;i++)\n    {\n      diametre = width/nbPoints * getSinValue(dephasage*i);\n      push();\n      translate(i*width/nbPoints + width/nbPoints/2,375);\n      rotate(radians(90 * getSinValue(0)));\n      fill(getGreyValue(i));\n      croix(0, 0, diametre);\n      pop();\n    }  \n  } \n\n  // Dessin de la fonction cosinus (un peu compliqué)\n  drawSinus(10, color(160));\n\n  // angle va incrémenter de 0 (sa valeur initiale) par pas de 1 degré\n  angle += 1;\n}\n\n//---------------------------------------\nfunction getGreyValue(i)\n{\n  return  color( map(i,0,nbPoints-1,0,200) ) ;\n}\n\n//---------------------------------------\nfunction getSinValue(phase) {\n  return sin(frequence * radians(angle + phase));\n}\n\n//---------------------------------------\nfunction croix(x, y, taille) // 3 paramètres\n{\n  rectMode(CENTER);\n  noStroke();\n  rect(x, y, taille, taille / 4);\n  rect(x, y, taille / 4, taille);\n}\n\n//---------------------------------------\nfunction drawSinus(border, colorAxis) {\n  stroke(colorAxis);\n  noFill();\n  line(border, 125, width - border, 125);\n  rect(border, border, width - 2 * border, 250 - 2 * border);\n\n  fill(colorAxis);\n  text(\"+1\", border + 4, 26);\n  text(\"-1\", border + 4, 236);\n  text(\"0\", border + 4, 123);\n\n  push();\n  stroke(200, 0, 0);\n  noFill();\n  beginShape();\n  for (var x = border; x <= width - border; x += 3) {\n    vertex(x, 125 - (125 - border) * sin(frequence * map(x, border, width - border, 0, TWO_PI)));\n  }\n  endShape();\n  pop();\n\n  fill(200, 0, 0);\n  noStroke();\n  var f = \"sin(\" + frequence + \"*angle)\";\n  if (frequence == 1) f = \"sin(angle)\";\n  var funcw = textWidth(f);\n  text(f, 0.5 * (width - funcw), 250 - 20);\n\n\n  for (var i = 0; i < nbPoints; i++) \n  {\n    var phase = dephasage * i;\n    var x = map((angle + phase) % 360.0, 0, 360.0, border, width - border);\n    var s = getSinValue(phase)\n    var y = 125 - (125 - border) * s;\n    \n    fill(0);\n    noStroke();\n      fill(getGreyValue(i));\n    ellipse(x, y, 5, 5);\n\n    stroke(getGreyValue(i));\n    line(x, y, x, 125);\n    line(x, y, border, y);\n\n    if (nbPoints == 1 && chkSinValues.checked())\n    {\n//      fill(colorAxis);\n      text(\"angle = \" + nf(angle % 360.0, 1, 1), x + 4, 123);\n    }\n    if (s > 0.99) s = 1;\n    if (s < -0.99) s = -1;\n\n    if (chkSinValues.checked())\n    {\n      fill(getGreyValue(i));\n      text(nf(s, 1, 1), border + 4, y - 4);\n    }\n  }\n}\n\nfunction keyPressed() {\n  if (key == '1')\n    mode = 0;\n  else if (key == '2')\n    mode = 1;\n  else if (key == ' ')\n    save(\"cours10_sinus.png\");\n}"
+  },
+  {
+    "id": "RRTRBQkXv",
+    "slug": "animation-sin-cos",
+    "name": "animationSinCos",
+    "title": "Animation sin/cos",
+    "description": "Ondas que nacen del centro: el tamaño de cada círculo sigue un seno según su distancia.",
+    "createdAt": "2025-10-21T19:45:37.214Z",
+    "updatedAt": "2025-10-23T17:00:58.057Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/RRTRBQkXv",
+    "tags": [
+      "animado"
+    ],
+    "code": "let nb=50;\nlet dim=0;\nlet margin = 60;\nlet f = 0.25;\nlet freq=-3;\nlet x, y;\n\nfunction setup() {\n  createCanvas(500, 500);\n  dim=(width-2*margin)/nb\n  angleMode(DEGREES)\n  //createLoop({duration:4, gif:true})\n}\n\nfunction draw() {\n  background(0);\n  noStroke()\n  fill(150)\n  rectMode(CENTER)\n\nfor (let j = 0; j < nb; j = j+1 ){\n  for (let i = 0; i < nb; i = i+1){\n\n    x = margin+dim/2+i*dim\n    y = margin+dim/2+j*dim\n    \n    f = sin(freq*frameCount+24*dist(width/2, height/2, x, y))\n    //f = sin(freq*frameCount + 3*dist(mouseX,mouseY, x, y))\n    //rect(margin+dim/2+i*dim,margin+dim/2+j*dim, 0.6*dim,0.4*dim)\n  \n    circle(x,y, f*dim)\n    \n    }\n  }\n}\n\n\n\n\n\n\n\nfunction myPattern(x,y,d,amp){\n  beginShape()\n    vertex(x-d/2 + random(-amp, amp), y-d/2 + random(-amp, amp))\n    vertex(x+d/2 + random(-amp, amp), y-d/2 + random(-amp, amp))\n    vertex(x+d/2 + random(-amp, amp), y+d/2 + random(-amp, amp))\n    vertex(x-d/2 + random(-amp, amp), y+d/2 + random(-amp, amp))\n  endShape(CLOSE)\n}\n\n//function keyPressed(){\n  //save('pattern.png')\n//}"
+  },
+  {
+    "id": "3Y0KyYp0e",
+    "slug": "grid-patterns",
+    "name": "grid_patterns",
+    "title": "Grid patterns",
+    "description": "Una grilla de líneas al azar: diagonales, verticales u horizontales. Cada tecla genera una nueva.",
+    "createdAt": "2025-11-19T17:20:23.433Z",
+    "updatedAt": "2025-11-19T17:35:36.991Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/3Y0KyYp0e",
+    "tags": [
+      "aleatorio",
+      "guarda imagen"
+    ],
+    "code": "//Número de cuadrados por fila y por columna\nlet nb = 30;\n//Dimensión (tamaño) de cada cuadrado individual (se calcula después)\nlet dim = 0;\n//Margen/espacio en píxeles desde los bordes del canvas\nlet margin = 20;\n//Coordenadas para posicionar cada cuadrado (se calculan en cada iteración)\nlet x,y;\n\nfunction setup() {\n  createCanvas(500, 500);\n  //Resta los márgenes y divide entre la cantidad de cuadrados\n  dim=(width-2*margin)/nb\n  noLoop()\n}\n\nfunction draw() {\n  background(255);\n  for(let j = 0; j<nb; j= j+1){\n    for (let i = 0; i<nb; i = i+1){\n      //Posición horizontal = margen inicial + (número de columna × tamaño del cuadrado)\n      x= margin+i*dim;\n      //Igual para la posicion vertical\n      y= margin+j*dim;\n      \n      noFill()\n      //stroke(220)\n      //rect(x,y,dim,dim)\n      stroke(0)\n      strokeWeight(4)\n      \n      //elegimos un numero random y lo guardamos en una variable temporal\n      let rnd = int(random(0,4))\n      \n      if (rnd==0){\n        line(x,y,x+dim,y+dim)\n      }\n      else if(rnd==1){\n        line(x, y+dim, x+dim, y)\n      }\n      else if(rnd==2){\n        line(x+dim/2,y,x+dim/2,y+dim)\n        \n      }\n      else{\n        line(x, y+dim/2, x+dim,y+dim/2)\n        \n      }\n    }\n  }\n}\n\nfunction keyPressed(){\n  redraw()\n  save(\"grid.png\")\n}"
+  },
+  {
+    "id": "7-8yCQPYJ",
+    "slug": "grid-truchet",
+    "name": "grid_truchet",
+    "title": "Grid truchet",
+    "description": "Mosaico de Truchet: cada celda es un triángulo en una de cuatro orientaciones.",
+    "createdAt": "2025-11-19T17:35:39.554Z",
+    "updatedAt": "2026-02-09T21:04:11.042Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/7-8yCQPYJ",
+    "tags": [
+      "aleatorio",
+      "guarda imagen"
+    ],
+    "code": "let nb = 20;\nlet dim = 0;\nlet margin = 20;\nlet x,y;\n\nfunction setup() {\n  createCanvas(500, 500);\n  dim=(width-2*margin)/nb\n  noLoop()\n}\n\nfunction draw() {\n  background(0);\n  for(let j = 0; j<nb; j= j+1){\n    for (let i = 0; i<nb; i = i+1){\n   \n      x= margin+i*dim;\n      y= margin+j*dim;\n      \n      //noFill()\n      //stroke(220)\n      //rect(x,y,dim,dim)\n      //stroke(0)\n      //strokeWeight(4)\n      noStroke()\n      fill(255)\n\n      let rnd = int(random(0,4))\n      \n      if (rnd==0){\n        triangle(x,y, x,y+dim, x+dim,y+dim)\n      }\n      else if(rnd==1){\n        triangle(x,y, x+dim,y+dim, x+dim, y)\n      }\n      else if(rnd==2){\n        triangle(x,y, x, y+dim, x+dim,y)        \n      }\n      else{\n        triangle(x, y+dim, x+dim,y+dim, x+dim, y)\n        \n      }\n    }\n  }\n}\n\nfunction keyPressed(){\n  redraw()\n  save(\"grid.png\")\n}"
+  },
+  {
+    "id": "mX_s48xcb",
+    "slug": "translate",
+    "name": "translate",
+    "title": "Translate",
+    "description": "Un cuadrado que gira con la posición horizontal del mouse.",
+    "createdAt": "2025-11-25T20:12:30.080Z",
+    "updatedAt": "2025-11-25T20:36:28.061Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/mX_s48xcb",
+    "tags": [
+      "mouse"
+    ],
+    "code": "let nb = 10\n\nfunction setup() {\n  createCanvas(500, 500);\n  rectMode(CENTER)\n  angleMode(DEGREES)\n}\n\nfunction draw() {\n  background(0);\n  translate(width/2, height/2)\n  //rotate(frameCount*0.2)\n  rotate(mouseX)\n  fill(255)\n  square(0,0,350)\n}"
+  },
+  {
+    "id": "lDF0Ll43J",
+    "slug": "spirograph",
+    "name": "Spirograph",
+    "title": "Spirograph",
+    "description": "Cuadrados que se achican y rotan formando una espiral. Probá los sliders.",
+    "createdAt": "2026-02-09T17:03:25.388Z",
+    "updatedAt": "2026-02-09T20:42:12.528Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/lDF0Ll43J",
+    "tags": [
+      "controles"
+    ],
+    "code": "let nb=30\nlet rot = 3\nlet dim = 350\nlet f = 1.0\nlet fmin = 0.2\nlet slidernb, sliderrot, sliderfmin\n\n\nfunction setup() {\n  createCanvas(500, 500);\n  rectMode(CENTER)\n  angleMode(DEGREES)\n  slidernb=createSlider(2,50,nb,1)\n  sliderrot=createSlider(0, 90, rot)\n  sliderfmin=createSlider(0.0, 1.0, fmin, 0.01)\n}\n\n//Cada cuadrado se dibuja con un tamaño decreciente (f * dim) y luego rota, creando una espiral de cuadrados que van de grande a pequeño, donde el primero es grande (350px) y el último es pequeño (70px).\nfunction draw() {\n  nb = slidernb.value()\n  rot = sliderrot.value()\n  fmin = sliderfmin.value()\n  \n  background(0);\n  translate(width/2, height/2)\n  noFill()\n  stroke(255)\n  for (let i = 0; i<nb; i=i+1){\n    //La función map() reescala un valor de un rango a otro rango. \n    //Su sintaxis es map(valor, inicio1, fin1, inicio2, fin2)\n    f=map(i,0,nb-1,1,fmin)\n    square(0,0,f * dim)\n    rotate(rot)\n  }\n  \n}"
+  },
+  {
+    "id": "sS4V3I6in",
+    "slug": "pruebita",
+    "name": "pruebita",
+    "title": "Pruebita",
+    "description": "Una variación del truchet que mezcla triángulos con círculos grandes y chicos.",
+    "createdAt": "2026-02-09T21:05:08.024Z",
+    "updatedAt": "2026-12-11T15:20:15.833Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/sS4V3I6in",
+    "tags": [
+      "aleatorio",
+      "guarda imagen"
+    ],
+    "code": "let nb = 20;\nlet dim = 0;\nlet margin = 20;\nlet x,y;\n\nfunction setup() {\n  createCanvas(500, 500);\n  dim=(width-2*margin)/nb\n  noLoop()\n}\n\nfunction draw() {\n  background(0);\n  for(let j = 0; j<nb; j= j+1){\n    for (let i=0; i<nb; i = i+1){\n   \n      x= margin+i*dim;\n      y= margin+j*dim;\n      \n      noStroke()\n      fill(255)\n\n      let rnd = int(random(0,4))\n      \n      if (rnd==0){\n        // círculo que ocupa toda la celda\n        circle(x+dim/2, y+dim/2, dim)\n      }\n      else if(rnd==1){\n        triangle(x,y, x+dim,y+dim, x+dim, y)\n      }\n      else if(rnd==2){\n        // círculo chico en el centro de la celda\n        circle(x+dim/2, y+dim/2, dim/2)\n      }\n      else{\n        triangle(x, y+dim, x+dim,y+dim, x+dim, y)\n        \n      }\n    }\n  }\n}\n\nfunction keyPressed(){\n  redraw()\n  save(\"grid.png\")\n}"
+  },
+  {
+    "id": "fJe7UvUXi",
+    "slug": "band-christmas",
+    "name": "Band christmas",
+    "title": "Band christmas",
+    "description": "Círculos que rotan y se repiten como una guirnalda. Jugá con los sliders.",
+    "createdAt": "2026-02-10T19:58:28.478Z",
+    "updatedAt": "2026-02-10T19:58:28.478Z",
+    "editorUrl": "https://editor.p5js.org/aleja.correa/sketches/fJe7UvUXi",
+    "tags": [
+      "controles",
+      "guarda imagen"
+    ],
+    "code": "let nb=10\nlet rot = 3\nlet dim = 350\nlet f = 1.0\nlet fmin = 0.2\nlet slidernb, sliderrot, sliderfmin\n\n\nfunction setup() {\n  createCanvas(500, 500);\n  rectMode(CENTER)\n  angleMode(DEGREES)\n  slidernb=createSlider(2,50,nb,1)\n  sliderrot=createSlider(0, 90, rot)\n  sliderfmin=createSlider(0.0, 1.0, fmin, 0.01)\n}\n\n\nfunction draw() {\n  nb = slidernb.value()\n  rot = sliderrot.value()\n  fmin = sliderfmin.value()\n  \n  background(0);\n  translate(width/2, height/2)\n  noFill()\n  stroke(255)\n  for (let i = 0; i<nb; i=i+1){\n    for (let j =0; j<nb; j=j+1){\n    f=map(i,0,nb-1,1,fmin)\n      circle(10, 50, f*dim)\n       //triangle(0, 0, 10, 10, f*dim, f*dim)\n    //square(0,0,f * dim)\n    rotate(rot)}\n  }\n  \n}\n\nfunction keyPressed(){\n  save(\".png\")\n}"
+  }
+]

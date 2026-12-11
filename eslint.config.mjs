@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Sketches originales de p5.js (código global, no módulos).
+    "public/sketches/**",
   ]),
 ]);
 
