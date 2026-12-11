@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import CodeBlock from "@/components/CodeBlock";
 import { ArrowLeft, ArrowRight } from "@/components/Icons";
 import SketchStage from "@/components/SketchStage";
-import { asset, formatDate, getSketch, number, sketches, TAGS } from "@/lib/sketches";
+import { asset, getSketch, number, sketches, TAGS } from "@/lib/sketches";
 
 export const dynamicParams = false;
 
@@ -39,7 +39,7 @@ export default async function SketchPage({ params }: { params: Promise<{ slug: s
 
         <aside className="lg:pt-2">
           <p className="font-mono text-base text-muted">
-            Nº {number(index)} - <time dateTime={sketch.createdAt}>{formatDate(sketch.createdAt)}</time>
+            Nº {number(index)}
           </p>
           <h1 className="mt-3 font-display text-5xl leading-none tracking-tight sm:text-7xl">{sketch.title}</h1>
           {sketch.title !== sketch.name && <p className="mt-2 font-mono text-base text-muted">{sketch.name}</p>}

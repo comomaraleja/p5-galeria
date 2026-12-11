@@ -34,12 +34,6 @@ export function getSketch(slug: string) {
 
 export const number = (i: number) => String(i + 1).padStart(2, "0");
 
-export function formatDate(iso: string) {
-  return new Date(iso)
-    .toLocaleDateString("es-AR", { day: "numeric", month: "short", year: "numeric" })
-    .replace(".", "");
-}
-
 export const TAGS: Record<string, { label: string; hint: string }> = {
   mouse: { label: "mouse", hint: "Reacciona al mouse: movelo o hacé clic sobre el canvas." },
   controles: { label: "controles", hint: "Tiene sliders debajo del canvas para modificarlo." },
